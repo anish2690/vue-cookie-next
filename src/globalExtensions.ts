@@ -1,7 +1,7 @@
 
 import { IVueCookieNext } from './VueCookieNext'
 
-declare module '@vue/runtime-core' {
+declare module 'vue' {
   export interface ComponentCustomProperties {
     $cookie: IVueCookieNext
   }
